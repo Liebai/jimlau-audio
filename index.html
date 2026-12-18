@@ -7,26 +7,24 @@
   <title>Jim Lau — Game Music Designer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
-    @font-face { font-family:"Futura Local"; src:url("./FuturaStd-Light.otf") format("opentype"); font-style:normal; font-weight:300; font-display:swap; }
-    @font-face { font-family:"Futura Local"; src:url("./FuturaStd-Bold.otf") format("opentype"); font-style:normal; font-weight:700; font-display:swap; }
     :root { --ink:#f5f5f5; --muted:#9a9a9a; --line:rgba(255,255,255,.72); --bg:#000; --panel:#090909; --accent:#fff; --magenta:#fff; --accent-ink:#000; --max:1180px; }
     * { box-sizing:border-box; }
     html { scroll-behavior:smooth; }
-    body { margin:0; background:#000; color:var(--ink); font-family:"Futura Local","DM Sans",system-ui,sans-serif; font-weight:300; line-height:1.55; }
+    body { margin:0; background:#000; color:var(--ink); font-family:Roboto,system-ui,sans-serif; font-weight:300; line-height:1.55; }
     a { color:inherit; }
     .wrap { width:min(var(--max),calc(100% - 48px)); margin:auto; }
-    .eyebrow { color:var(--ink); font:500 12px/1 "DM Mono",monospace; letter-spacing:.18em; text-transform:uppercase; }
+    .eyebrow { color:var(--ink); font:500 12px/1 Roboto,system-ui,sans-serif; letter-spacing:.18em; text-transform:uppercase; }
     .site-header { position:fixed; inset:0 0 auto; z-index:20; background:#fff; color:#000; }
     .header-inner { position:relative; min-height:122px; display:flex; align-items:flex-start; justify-content:flex-start; gap:24px; padding-top:18px; }
-    .brand { display:block; align-self:center; padding:14px 26px 16px; background:#fff; color:#000; text-decoration:none; font-family:"Futura Local","DM Sans",system-ui,sans-serif; font-size:50px; line-height:.95; font-weight:300; letter-spacing:-.06em; text-transform:uppercase; }
+    .brand { display:block; align-self:center; padding:14px 26px 16px; background:#fff; color:#000; text-decoration:none; font-family:Roboto,system-ui,sans-serif; font-size:50px; line-height:.95; font-weight:300; letter-spacing:-.06em; text-transform:uppercase; }
     .brand-mark { display:none; }
     .brand::after { content:none; }
     .nav { display:grid; grid-template-columns:repeat(2,128px); gap:16px 18px; padding:18px 26px 20px; background:#fff; }
     .nav a { display:block; padding:4px 6px; color:#000; text-decoration:none; font-size:13px; font-weight:600; text-transform:uppercase; transition:background-color .08s ease,color .08s ease; }
     .nav a:hover,.nav a:focus-visible,.nav a:first-child:hover,.nav a:first-child:focus-visible,.nav a:nth-child(2):hover,.nav a:nth-child(2):focus-visible,.nav a:nth-child(3):hover,.nav a:nth-child(3):focus-visible,.nav a:nth-child(4):hover,.nav a:nth-child(4):focus-visible { background:#000; color:#fff; }
-    .nav-toggle { display:none; border:1px solid var(--line); background:none; color:var(--ink); padding:9px 11px; font:500 12px "DM Mono",monospace; }
+    .nav-toggle { display:none; border:1px solid var(--line); background:none; color:var(--ink); padding:9px 11px; font:500 12px Roboto,system-ui,sans-serif; }
     .hero { min-height:735px; padding:240px 0 92px; border-bottom:1px solid var(--line); }
     .hero-grid { display:grid; grid-template-columns:1fr 1fr; gap:68px; min-height:420px; align-items:center; }
     .hero .eyebrow { display:none; }
@@ -48,11 +46,11 @@
     .hero-card figcaption { display:none; }
     .section { padding:92px 0; border-bottom:1px solid var(--line); }
     .section-head { display:flex; justify-content:space-between; align-items:end; gap:24px; margin-bottom:34px; }
-    .section h2 { margin-top:12px; font-family:"Playfair Display",Georgia,serif; font-size:clamp(36px,5vw,62px); line-height:1; letter-spacing:-.04em; }
-    #work, #soundtrack { font-family:"Futura Local","DM Sans",system-ui,sans-serif; }
-    #work .section-head h2, #soundtrack .section-head h2 { font-family:"Futura Local","DM Sans",system-ui,sans-serif; font-weight:300; }
-    #work .work-card, #soundtrack .soundtrack-row, #soundtrack .soundtrack-songs { font-family:"Futura Local","DM Sans",system-ui,sans-serif; font-weight:300; }
-    #work .work-card h3, #soundtrack .soundtrack-row h3 { font-family:"Futura Local","DM Sans",system-ui,sans-serif; font-weight:300; }
+    .section h2 { margin-top:12px; font-family:Roboto,system-ui,sans-serif; font-size:clamp(36px,5vw,62px); line-height:1; letter-spacing:-.04em; }
+    #work, #soundtrack { font-family:Roboto,system-ui,sans-serif; }
+    #work .section-head h2, #soundtrack .section-head h2 { font-family:Roboto,system-ui,sans-serif; font-weight:300; }
+    #work .work-card, #soundtrack .soundtrack-row, #soundtrack .soundtrack-songs { font-family:Roboto,system-ui,sans-serif; font-weight:300; }
+    #work .work-card h3, #soundtrack .soundtrack-row h3 { font-family:Roboto,system-ui,sans-serif; font-weight:300; }
     .section-intro { max-width:390px; color:var(--muted); font-size:14px; }
     .work-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; align-items:start; }
     .work-grid .work-card:nth-child(even) { transform:none; }
@@ -62,7 +60,7 @@
     .work-card::after { content:""; position:absolute; inset:35% 0 0; background:linear-gradient(transparent,rgba(8,11,10,.96)); }
     .work-card:hover img { transform:scale(1.04); opacity:.65; }
     .work-content { position:relative; z-index:1; padding:24px; }
-    .work-number { color:var(--ink); font:12px "DM Mono",monospace; }
+    .work-number { color:var(--ink); font:12px Roboto,system-ui,sans-serif; }
     .work-card h3 { max-width:520px; margin-top:12px; font-size:22px; line-height:1.15; }
     .work-card p { max-width:500px; margin-top:10px; color:var(--muted); font-size:13px; }
     .soundtrack-layout { display:grid; grid-template-columns:minmax(300px,.9fr) minmax(0,1.55fr); gap:0; min-height:744px; align-items:start; transition:min-height .95s cubic-bezier(.22,.61,.36,1); }
@@ -84,13 +82,13 @@
     .soundtrack-layout[data-active=""] .soundtrack-preview { height:62px; transform:none; }
     .soundtrack-layout[data-active="1"] .soundtrack-preview[data-preview="1"],.soundtrack-layout[data-active="2"] .soundtrack-preview[data-preview="2"],.soundtrack-layout[data-active="3"] .soundtrack-preview[data-preview="3"],.soundtrack-layout[data-active="4"] .soundtrack-preview[data-preview="4"],.soundtrack-layout[data-active="5"] .soundtrack-preview[data-preview="5"],.soundtrack-layout[data-active="6"] .soundtrack-preview[data-preview="6"],.soundtrack-layout[data-active="7"] .soundtrack-preview[data-preview="7"],.soundtrack-layout[data-active="8"] .soundtrack-preview[data-preview="8"],.soundtrack-layout[data-active="9"] .soundtrack-preview[data-preview="9"],.soundtrack-layout[data-active="10"] .soundtrack-preview[data-preview="10"],.soundtrack-layout[data-active="11"] .soundtrack-preview[data-preview="11"],.soundtrack-layout[data-active="12"] .soundtrack-preview[data-preview="12"] { z-index:10; height:380px; object-fit:cover; object-position:center top; background:transparent; filter:none; transform:translateY(-318px); }
     .soundtrack-layout[data-active="2"] .soundtrack-preview[data-preview="1"],.soundtrack-layout[data-active="3"] .soundtrack-preview[data-preview="1"],.soundtrack-layout[data-active="3"] .soundtrack-preview[data-preview="2"],.soundtrack-layout[data-active="4"] .soundtrack-preview[data-preview="1"],.soundtrack-layout[data-active="4"] .soundtrack-preview[data-preview="2"],.soundtrack-layout[data-active="4"] .soundtrack-preview[data-preview="3"],.soundtrack-layout[data-active="5"] .soundtrack-preview[data-preview="1"],.soundtrack-layout[data-active="5"] .soundtrack-preview[data-preview="2"],.soundtrack-layout[data-active="5"] .soundtrack-preview[data-preview="3"],.soundtrack-layout[data-active="5"] .soundtrack-preview[data-preview="4"],.soundtrack-layout[data-active="6"] .soundtrack-preview[data-preview="1"],.soundtrack-layout[data-active="6"] .soundtrack-preview[data-preview="2"],.soundtrack-layout[data-active="6"] .soundtrack-preview[data-preview="3"],.soundtrack-layout[data-active="6"] .soundtrack-preview[data-preview="4"],.soundtrack-layout[data-active="6"] .soundtrack-preview[data-preview="5"] { transform:translateY(-22px); }
-    .soundtrack-caption h3 { margin-top:22px; font-family:"Playfair Display",Georgia,serif; font-size:30px; line-height:1.1; }
+    .soundtrack-caption h3 { margin-top:22px; font-family:Roboto,system-ui,sans-serif; font-size:30px; line-height:1.1; }
     .soundtrack-caption p { max-width:280px; margin-top:10px; color:var(--muted); font-size:14px; }
     .platforms { display:flex; flex-wrap:wrap; gap:8px; margin-top:20px; }
-    .platforms a { color:var(--ink); border-bottom:1px solid rgba(255,255,255,.4); text-decoration:none; font:12px "DM Mono",monospace; }
+    .platforms a { color:var(--ink); border-bottom:1px solid rgba(255,255,255,.4); text-decoration:none; font:12px Roboto,system-ui,sans-serif; }
     .soundtrack-list { position:relative; border-top:1px solid var(--line); }
     .soundtrack-tools { display:flex; justify-content:flex-end; align-items:center; gap:24px; margin:0 0 4px auto; }
-    .soundtrack-tools a { padding:5px 8px; border:0; color:var(--ink); text-decoration:none; font:300 12px "Futura Local","DM Sans",system-ui,sans-serif; }
+    .soundtrack-tools a { padding:5px 8px; border:0; color:var(--ink); text-decoration:none; font:300 12px Roboto,system-ui,sans-serif; }
     .soundtrack-tools img { display:block; width:auto; max-width:118px; height:34px; object-fit:contain; background:transparent; }
     .soundtrack-tools a:first-child img { transform:translateY(2px); }
     .soundtrack-tools a:last-child img { max-width:153px; height:50px; transform:translateY(0); }
@@ -99,7 +97,7 @@
     .soundtrack-row { position:relative; min-height:62px; display:flex; flex-direction:column; justify-content:center; padding:12px 0 12px 32px; border-bottom:1px solid var(--line); will-change:min-height,padding,transform; transition:min-height .42s ease,padding .42s ease,color .36s ease,transform .5s cubic-bezier(.22,.61,.36,1); }
     .soundtrack-row-head { display:grid; grid-template-columns:1fr auto; gap:18px; align-items:center; }
     .soundtrack-row h3 { font-size:18px; line-height:1.2; }
-    .soundtrack-count { font:300 14px "Futura Local","DM Sans",system-ui,sans-serif; }
+    .soundtrack-count { font:300 14px Roboto,system-ui,sans-serif; }
     .soundtrack-row.is-active { min-height:380px; display:flex; flex-direction:column; justify-content:flex-start; padding:18px 0 22px 32px; color:var(--ink); }
     .soundtrack-row.is-active .soundtrack-row-head { align-items:start; }
     .soundtrack-row.is-active h3,.soundtrack-row.is-active .soundtrack-count { color:#fff; }
@@ -111,16 +109,16 @@
     .soundtrack-songs a:hover { text-decoration:underline; }
     .facts { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
     .fact { padding:28px; border:1px solid var(--line); background:rgba(255,255,255,.025); }
-    .fact h3 { font:500 14px "DM Mono",monospace; color:var(--ink); text-transform:uppercase; letter-spacing:.1em; }
+    .fact h3 { font:500 14px Roboto,system-ui,sans-serif; color:var(--ink); text-transform:uppercase; letter-spacing:.1em; }
     #about .section-head { display:block; text-align:center; margin-bottom:28px; }
     #about .section-head { display:none; }
     #about .section-head > div { width:100%; }
     #about .eyebrow { display:none; }
-    #about .section-head h2 { margin-top:0; font-family:"Futura Local","DM Sans",system-ui,sans-serif; font-size:clamp(32px,4vw,48px); font-weight:700; letter-spacing:-.04em; text-transform:uppercase; }
+    #about .section-head h2 { margin-top:0; font-family:Roboto,system-ui,sans-serif; font-size:clamp(32px,4vw,48px); font-weight:700; letter-spacing:-.04em; text-transform:uppercase; }
     #about .section-intro { display:none; }
     #about .facts { display:grid; grid-template-columns:1fr 1fr; gap:16px; align-items:start; }
     #about .fact { width:auto; min-height:0; padding:0; border:0; background:none; text-align:left; }
-    #about .fact h3 { margin:0 0 16px; color:var(--ink); font:300 22px/1 "Futura Local","DM Sans",system-ui,sans-serif; letter-spacing:-.04em; text-transform:uppercase; }
+    #about .fact h3 { margin:0 0 16px; color:var(--ink); font:300 22px/1 Roboto,system-ui,sans-serif; letter-spacing:-.04em; text-transform:uppercase; }
     #about .fact:first-child { order:2; }
     #about .fact:last-child { order:1; }
     #about .fact:first-child .chip:last-child { margin-top:12px; padding:10px 14px; font-size:16px; }
@@ -141,22 +139,22 @@
     #about .partner-image { display:block; width:auto; max-width:128px; height:42px; object-fit:contain; object-position:center; }
     #about .fact:last-child .chip:nth-child(2) .partner-image { width:auto; max-width:128px; height:42px; }
     .contact { position:relative; display:flex; min-height:420px; align-items:center; justify-content:center; overflow:hidden; text-align:center; background:#000; }
-    #contact, #contact .contact-content, #contact .contact-title, #contact .contact-link { font-family:"Futura Local","DM Sans",system-ui,sans-serif; font-weight:300; }
-    .contact::before { content:""; position:absolute; inset:0; background:linear-gradient(rgba(0,0,0,.34),rgba(0,0,0,.44)),url("contact-piano.jpg") center/cover no-repeat; filter:grayscale(1) contrast(1.08) brightness(.78); }
+    #contact, #contact .contact-content, #contact .contact-title, #contact .contact-link { font-family:Roboto,system-ui,sans-serif; font-weight:300; }
+    .contact::before { content:""; position:absolute; inset:0; background:linear-gradient(rgba(0,0,0,.34),rgba(0,0,0,.44)),url("images/contact-piano.jpg") center/cover no-repeat; filter:grayscale(1) contrast(1.08) brightness(.78); }
     .contact > * { position:relative; z-index:1; }
     #contact { padding-top:0; padding-bottom:0; }
     .contact-content { display:flex; flex-direction:column; align-items:center; gap:34px; }
-    .contact-title { color:#fff; font:300 clamp(44px,7vw,88px)/.95 "Futura Local","DM Sans",system-ui,sans-serif; letter-spacing:-.06em; text-transform:uppercase; }
+    .contact-title { color:#fff; font:300 clamp(44px,7vw,88px)/.95 Roboto,system-ui,sans-serif; letter-spacing:-.06em; text-transform:uppercase; }
     .contact-links { display:flex; align-items:baseline; justify-content:center; gap:24px; flex-wrap:wrap; }
     .contact-copy { max-width:580px; color:var(--muted); font-size:20px; }
-    .contact-link { display:inline-block; margin-top:0; color:var(--ink); font:300 clamp(18px,2.6vw,32px) "Futura Local","DM Sans",system-ui,sans-serif; text-decoration:none; word-break:break-word; }
-    .contact-instagram { color:var(--ink); font:300 clamp(18px,2.6vw,32px) "Futura Local","DM Sans",system-ui,sans-serif; text-decoration:none; }
+    .contact-link { display:inline-block; margin-top:0; color:var(--ink); font:300 clamp(18px,2.6vw,32px) Roboto,system-ui,sans-serif; text-decoration:none; word-break:break-word; }
+    .contact-instagram { color:var(--ink); font:300 clamp(18px,2.6vw,32px) Roboto,system-ui,sans-serif; text-decoration:none; }
     .contact-link:hover,.contact-link:focus-visible { color:#fff; }
     .contact-instagram:hover,.contact-instagram:focus-visible { color:#fff; }
-    footer { padding:30px 0 44px; color:var(--muted); font:300 14px "Futura Local","DM Sans",system-ui,sans-serif; }
+    footer { padding:30px 0 44px; color:var(--muted); font:300 14px Roboto,system-ui,sans-serif; }
     footer .wrap { display:flex; justify-content:space-between; gap:20px; }
     .footer-links { display:flex; gap:8px; }
-    .footer-links a { display:inline-flex; min-width:48px; height:32px; align-items:center; justify-content:center; border:0; color:var(--ink); text-decoration:none; font:700 14px/1 "Futura Local","DM Sans",system-ui,sans-serif; }
+    .footer-links a { display:inline-flex; min-width:48px; height:32px; align-items:center; justify-content:center; border:0; color:var(--ink); text-decoration:none; font:700 14px/1 Roboto,system-ui,sans-serif; }
     .footer-links svg { display:block; width:22px; height:18px; fill:none; stroke:currentColor; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
     .footer-links img { display:block; width:auto; max-width:38px; height:30px; object-fit:contain; background:transparent; }
     .footer-links a:first-child svg { width:25px; height:18px; fill:#00aeec; stroke:none; }
@@ -165,7 +163,7 @@
     .footer-links a:first-child:hover,.footer-links a:first-child:focus-visible { color:#fff; border-color:#fff; }
     .footer-links a:last-child:hover,.footer-links a:last-child:focus-visible { color:#fff; border-color:#fff; }
     .language-switch { position:absolute; top:40px; right:24px; display:flex; align-items:center; gap:4px; }
-    .language-switch button { border:0; background:#fff; color:#000; padding:5px 6px; font:300 12px/1 "Futura Local","DM Sans",system-ui,sans-serif; cursor:pointer; }
+    .language-switch button { border:0; background:#fff; color:#000; padding:5px 6px; font:300 12px/1 Roboto,system-ui,sans-serif; cursor:pointer; }
     .language-switch button.is-active,.language-switch button:hover,.language-switch button:focus-visible { background:#000; color:#fff; }
     html.lang-zh body, html.lang-zh body *:not(svg) { font-family:"Shippori Mincho",serif !important; }
     html.lang-zh .hero-copy { width:100%; max-width:100%; }
@@ -211,36 +209,36 @@
           </div>
           <div class="hero-actions"><a class="button primary" href="#work">Explore selected work</a><a class="button" href="mailto:liujunyi.lb@foxmail.com">Start a conversation</a></div>
         </div>
-        <figure class="hero-card"><img src="hero-piano.jpg" alt="Jim Lau playing piano" /><figcaption><span>Jim Lau</span><span>Wuthering Waves</span></figcaption></figure>
+        <figure class="hero-card"><img src="images/hero-piano.jpg" alt="Jim Lau playing piano" /><figcaption><span>Jim Lau</span><span>Wuthering Waves</span></figcaption></figure>
       </div>
     </section>
     <section class="section" id="work">
       <div class="wrap"><div class="section-head"><div><h2>Showcase</h2></div></div>
         <div class="work-grid">
           <a class="work-card" href="https://www.bilibili.com/video/BV1b4Li6sEim/?spm_id_from=333.1387.upload.video_card.click" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/VHpI2w73UG4/hqdefault.jpg" alt="Wuthering Waves cinematic" /><div class="work-content"><span class="work-number">01 / GAME MUSIC</span><h3>Wuthering Waves — Faded Colors of the Past</h3><p>Cinematic music design for a TGA award-winning project.</p></div></a>
-          <a class="work-card" href="https://www.bilibili.com/video/BV1ndYoeBEWc/" target="_blank" rel="noopener"><img src="https://jimlau.audio/thumb_jazz.jpg" alt="Jazz piano analysis" /><div class="work-content"><span class="work-number">02 / EDUCATION</span><h3>Jazz piano analysis &amp; improvisation</h3><p>An open class on McCoy Tyner, harmony and learning to improvise.</p></div></a>
-          <a class="work-card" href="https://www.bilibili.com/video/BV1rt421V7UK/" target="_blank" rel="noopener"><img src="https://jimlau.audio/thumb_mollo.png" alt="Mollo Anomalie transcription" /><div class="work-content"><span class="work-number">03 / TRANSCRIPTION</span><h3>Mollo — Anomalie</h3><p>A self-made transcription blending neo-jazz, hip-hop and fusion.</p></div></a>
-          <a class="work-card" href="https://www.bilibili.com/video/BV1is4y1b75D/" target="_blank" rel="noopener"><img src="https://jimlau.audio/thumb_dust.jpg" alt="Dust to Dust animated short" /><div class="work-content"><span class="work-number">04 / ANIMATION</span><h3>Dust to Dust</h3><p>Original music for an animated short film, formerly Song of Spring.</p></div></a>
+          <a class="work-card" href="https://www.bilibili.com/video/BV1ndYoeBEWc/" target="_blank" rel="noopener"><img src="images/thumb_jazz.jpg" alt="Jazz piano analysis" /><div class="work-content"><span class="work-number">02 / EDUCATION</span><h3>Jazz piano analysis &amp; improvisation</h3><p>An open class on McCoy Tyner, harmony and learning to improvise.</p></div></a>
+          <a class="work-card" href="https://www.bilibili.com/video/BV1rt421V7UK/" target="_blank" rel="noopener"><img src="images/thumb_mollo.png" alt="Mollo Anomalie transcription" /><div class="work-content"><span class="work-number">03 / TRANSCRIPTION</span><h3>Mollo — Anomalie</h3><p>A self-made transcription blending neo-jazz, hip-hop and fusion.</p></div></a>
+          <a class="work-card" href="https://www.bilibili.com/video/BV1is4y1b75D/" target="_blank" rel="noopener"><img src="images/thumb_dust.jpg" alt="Dust to Dust animated short" /><div class="work-content"><span class="work-number">04 / ANIMATION</span><h3>Dust to Dust</h3><p>Original music for an animated short film, formerly Song of Spring.</p></div></a>
         </div>
       </div>
     </section>
     <section class="section" id="soundtrack">
-      <div class="wrap"><div class="section-head"><div><h2>Works</h2></div><div class="soundtrack-tools"><a href="https://music.163.com/#/artist?id=99416268" target="_blank" rel="noopener" aria-label="网易云音乐"><img src="netease-cloud-logo-transparent.png" alt="网易云音乐" /></a><a href="https://open.spotify.com/artist/73y4hiJn32VtQa4zaPvgGQ" target="_blank" rel="noopener" aria-label="Spotify"><img src="spotify-logo.png" alt="Spotify" /></a></div></div>
+      <div class="wrap"><div class="section-head"><div><h2>Works</h2></div><div class="soundtrack-tools"><a href="https://music.163.com/#/artist?id=99416268" target="_blank" rel="noopener" aria-label="网易云音乐"><img src="images/netease-cloud-logo-transparent.png" alt="网易云音乐" /></a><a href="https://open.spotify.com/artist/73y4hiJn32VtQa4zaPvgGQ" target="_blank" rel="noopener" aria-label="Spotify"><img src="spotify-logo.png" alt="Spotify" /></a></div></div>
         <div class="soundtrack-layout" data-active="">
           <div>
             <div class="soundtrack-preview-stack" aria-label="Album previews">
-              <img class="soundtrack-preview" data-preview="1" tabindex="0" src="album-dream-in-flower.jpg" alt="Flowers in a Dream preview" />
-              <img class="soundtrack-preview" data-preview="2" tabindex="0" src="album-old-night.jpg" alt="Beneath the Stars of the Old Night preview" />
-              <img class="soundtrack-preview" data-preview="3" tabindex="0" src="album-wind-snow.jpg" alt="Until the Snow Settles preview" />
-              <img class="soundtrack-preview" data-preview="4" tabindex="0" src="album-gilded-expectations.jpg" alt="Gilded Expectations preview" />
-              <img class="soundtrack-preview" data-preview="5" tabindex="0" src="album-fly-toward-spring.jpg" alt="Fly Toward Spring preview" />
-              <img class="soundtrack-preview" data-preview="6" tabindex="0" src="album-waking-moon.jpg" alt="Songs for the Waking Moon preview" />
-              <img class="soundtrack-preview" data-preview="7" tabindex="0" src="album-shell-lullaby.jpg" alt="Lullaby in the Shell preview" />
-              <img class="soundtrack-preview" data-preview="8" tabindex="0" src="album-second-sunrise.jpg" alt="Second Sunrise preview" />
-              <img class="soundtrack-preview" data-preview="9" tabindex="0" src="album-dawn-ruins.jpg" alt="Dawn over the Ruins preview" />
-              <img class="soundtrack-preview" data-preview="10" tabindex="0" src="album-myriad-notes.jpg" alt="Myriad Notes, Ever New preview" />
-              <img class="soundtrack-preview" data-preview="11" tabindex="0" src="album-dawn-breaks.jpg" alt="Dawn Breaks preview" />
-              <img class="soundtrack-preview" data-preview="12" tabindex="0" src="album-traveler-mountains.jpg" alt="Traveler over the Mountains preview" />
+              <img class="soundtrack-preview" data-preview="1" tabindex="0" src="images/album-dream-in-flower.jpg" alt="Flowers in a Dream preview" />
+              <img class="soundtrack-preview" data-preview="2" tabindex="0" src="images/album-old-night.jpg" alt="Beneath the Stars of the Old Night preview" />
+              <img class="soundtrack-preview" data-preview="3" tabindex="0" src="images/album-wind-snow.jpg" alt="Until the Snow Settles preview" />
+              <img class="soundtrack-preview" data-preview="4" tabindex="0" src="images/album-gilded-expectations.jpg" alt="Gilded Expectations preview" />
+              <img class="soundtrack-preview" data-preview="5" tabindex="0" src="images/album-fly-toward-spring.jpg" alt="Fly Toward Spring preview" />
+              <img class="soundtrack-preview" data-preview="6" tabindex="0" src="images/album-waking-moon.jpg" alt="Songs for the Waking Moon preview" />
+              <img class="soundtrack-preview" data-preview="7" tabindex="0" src="images/album-shell-lullaby.jpg" alt="Lullaby in the Shell preview" />
+              <img class="soundtrack-preview" data-preview="8" tabindex="0" src="images/album-second-sunrise.jpg" alt="Second Sunrise preview" />
+              <img class="soundtrack-preview" data-preview="9" tabindex="0" src="images/album-dawn-ruins.jpg" alt="Dawn over the Ruins preview" />
+              <img class="soundtrack-preview" data-preview="10" tabindex="0" src="images/album-myriad-notes.jpg" alt="Myriad Notes, Ever New preview" />
+              <img class="soundtrack-preview" data-preview="11" tabindex="0" src="images/album-dawn-breaks.jpg" alt="Dawn Breaks preview" />
+              <img class="soundtrack-preview" data-preview="12" tabindex="0" src="images/album-traveler-mountains.jpg" alt="Traveler over the Mountains preview" />
             </div>
           </div>
           <div class="soundtrack-list">
@@ -260,10 +258,10 @@
         </div>
       </div>
     </section>
-    <section class="section" id="about"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Practice &amp; collaboration</div><h2>About the work</h2></div><p class="section-intro">From the first sketch to the final mix, music is treated as part of the game's design language.</p></div><div class="facts"><div class="fact"><h3>Abilities</h3><div class="chips"><span class="chip">Ableton</span><span class="chip">Cubase</span><span class="chip">Mixing</span><span class="chip">Jazz piano</span><span class="chip">English / Deutsch</span></div></div><div class="fact"><h3>Partners</h3><div class="chips"><span class="chip"><img class="partner-image" src="wuthering-waves-logo-transparent.png" onerror="this.onerror=null;this.src='wuthering-waves-logo.png'" alt="Wuthering Waves" /></span><span class="chip"><img class="partner-image" src="dove-logo-new.png" onerror="this.onerror=null;this.src='dove-logo.png'" alt="Dove" /></span><span class="chip"><img class="partner-image" src="huawei-logo-transparent.png" onerror="this.onerror=null;this.src='huawei-logo.jfif'" alt="Huawei" /></span><span class="chip"><img class="partner-image" src="shangri-la-logo.png" alt="Shangri-La" /></span></div></div></div></div></section>
+    <section class="section" id="about"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Practice &amp; collaboration</div><h2>About the work</h2></div><p class="section-intro">From the first sketch to the final mix, music is treated as part of the game's design language.</p></div><div class="facts"><div class="fact"><h3>Abilities</h3><div class="chips"><span class="chip">Ableton</span><span class="chip">Cubase</span><span class="chip">Mixing</span><span class="chip">Jazz piano</span><span class="chip">English / Deutsch</span></div></div><div class="fact"><h3>Partners</h3><div class="chips"><span class="chip"><img class="partner-image" src="images/wuthering-waves-logo-transparent.png" onerror="this.onerror=null;this.src='images/wuthering-waves-logo.png'" alt="Wuthering Waves" /></span><span class="chip"><img class="partner-image" src="images/dove-logo-new.png" onerror="this.onerror=null;this.src='images/dove-logo.png'" alt="Dove" /></span><span class="chip"><img class="partner-image" src="images/huawei-logo-transparent.png" onerror="this.onerror=null;this.src='images/huawei-logo.jfif'" alt="Huawei" /></span><span class="chip"><img class="partner-image" src="images/shangri-la-logo.png" alt="Shangri-La" /></span></div></div></div></div></section>
     <section class="section" id="contact"><div class="wrap contact"><div class="contact-content"><h2 class="contact-title">Contact</h2><div class="contact-links"><a class="contact-link" href="mailto:liujunyi.lb@foxmail.com">liujunyi.lb@foxmail.com</a></div></div></div></section>
   </main>
-  <footer><div class="wrap"><span>© 2026 Jim Lau · Game Music Design</span><span class="footer-links"><a href="https://space.bilibili.com/1533479443" target="_blank" rel="noopener" aria-label="Bilibili"><img src="bilibili.svg" alt="Bilibili" /></a><a href="https://www.instagram.com/liujunyileo/" target="_blank" rel="noopener" aria-label="Instagram"><img src="instagram-logo-transparent.png" onerror="this.onerror=null;this.src='instagram-logo.avif'" alt="Instagram" /></a></span></div></footer>
+  <footer><div class="wrap"><span>© 2026 Jim Lau · Game Music Design</span><span class="footer-links"><a href="https://space.bilibili.com/1533479443" target="_blank" rel="noopener" aria-label="Bilibili"><img src="images/bilibili.svg" alt="Bilibili" /></a><a href="https://www.instagram.com/liujunyileo/" target="_blank" rel="noopener" aria-label="Instagram"><img src="images/instagram-logo-transparent.png" onerror="this.onerror=null;this.src='images/instagram-logo.avif'" alt="Instagram" /></a></span></div></footer>
   <script>
     const toggle = document.querySelector('.nav-toggle'); const nav = document.querySelector('.nav');
     toggle.addEventListener('click', () => { const open = nav.classList.toggle('is-open'); toggle.setAttribute('aria-expanded', String(open)); });
